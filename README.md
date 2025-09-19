@@ -13,5 +13,5 @@ Created an online academy website for Quran learning with responsive design and 
 - Responsive design
 - Inquiry/contact forms
 
-## 📸 Screenshots
-![Best Quran Lesson](./assets/home.png)
+## 📸 Live Project
+https://bestquranlesson.com/
